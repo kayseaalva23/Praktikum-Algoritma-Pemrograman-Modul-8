@@ -1,0 +1,20 @@
+# Kaysea Alva Hidayat
+# 065002600036
+# Praktikum Pemrograman Modul 8
+def perpangkatan(angka, pangkat):
+    if pangkat == 0:
+        return 1
+    elif pangkat < 0:
+        return 1 / perpangkatan(angka, -pangkat)
+    else:
+        return angka * perpangkatan(angka, pangkat - 1)
+
+
+print("Program Perpangkatan")
+
+angka = float(input("Masukkan Angka: "))
+pangkat = int(input("Masukkan Pangkatnya: "))
+
+hasil = perpangkatan(angka, pangkat)
+
+print("Hasilnya adalah:", hasil)
