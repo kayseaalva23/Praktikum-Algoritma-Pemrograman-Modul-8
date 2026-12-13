@@ -1,0 +1,18 @@
+# Kaysea Alva Hidayat
+# 065002600036
+# Praktikum Pemrograman Modul 8
+
+def penjumlahan(jumlah, angka, total):
+    if angka <= jumlah:
+        bilangan = int(input("Masukkan bilangan ke-{}: ".format(angka)))
+        total = total + bilangan
+        angka = angka + 1
+        return penjumlahan(jumlah, angka, total)
+    else:
+        return total
+
+
+masukkan = int(input("Masukkan Jumlah: "))
+hasil = penjumlahan(masukkan, 1, 0)
+
+print("Hasil dari penjumlahan adalah:", hasil)
